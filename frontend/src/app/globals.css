@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #fdfcfb; /* Zero-Blue Pearl White */
+  --foreground: #0c110c; /* Neutral Black-Forest */
+  --card: #ffffff; 
+  --card-foreground: #0c110c;
+  --popover: #ffffff;
+  --popover-foreground: #0c110c;
+  --primary: #11421b; /* Official National Green */
+  --primary-foreground: #ffffff;
+  --saffron: #ea580c; /* Heritage Saffron */
+  --green: #11421b;
+  --secondary: #f5f5f4;
+  --secondary-foreground: #0c110c;
+  --muted: #f5f5f4;
+  --muted-foreground: #57534e;
+  --accent: #fffbeb;
+  --accent-foreground: #ea580c;
+  --border: #e7e5e4;
+  --input: #e7e5e4;
+  --ring: #11421b;
+  
+  --mesh-gradient: none;
+
+  --font-inter: 'Inter', sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+}
+
+.dark {
+  --background: #050705; /* Absolute Zero-Blue Black */
+  --foreground: #f0fdf4;
+  --card: #0c110c; 
+  --card-foreground: #f0fdf4;
+  --popover: #050705;
+  --popover-foreground: #f0fdf4;
+  --primary: #f59e0b; /* Heritage Amber */
+  --primary-foreground: #050705;
+  --secondary: #0c110c;
+  --secondary-foreground: #f0fdf4;
+  --muted: #050705;
+  --muted-foreground: #78716c;
+  --accent: #0c110c;
+  --accent-foreground: #f59e0b;
+  --border: #1c1917;
+  --input: #1c1917;
+  --ring: #f59e0b;
+
+  --mesh-gradient: none;
+}
+
+.bg-topo {
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 11h78v78H11V11zm2 2h74v74H13V13zm2 2h70v70H15V15zm2 2h66v66H17V17zm2 2h62v62H19V19zm2 2h58v58H21V21zm2 2h54v54H23V23zm2 2h50v50H25V25zm2 2h46v46H27V27zm2 2h42v42H29V29zm2 2h38v38H31V31zm2 2h34v34H33V33zm2 2h30v30H35V35zm2 2h26v26H37V37zm2 2h22v22H39V39zm2 2h18v18H41V41zm2 2h14v14H43V43zm2 2h10v10H45V45zm2 2h6v6H47V47zm2 2h2v2H49V49z' fill='currentColor' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-jakarta), var(--font-inter), sans-serif;
+  transition: background-color 0.4s cubic-bezier(0.4, 0, 0.2, 1), 
+              color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+* {
+  --tw-ring-color: transparent !important;
+  --tw-shadow: 0 0 #0000 !important;
+  --tw-shadow-colored: 0 0 #0000 !important;
+}

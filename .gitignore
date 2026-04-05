@@ -1,0 +1,41 @@
+# .gitignore: GovAI Indian National Gateway 🇮🇳🚀
+
+# --- Security & Environment ---
+backend/.env
+frontend/.env.local
+.env
+*.pem
+*.key
+
+# --- Project Cleanup & Redundancy ---
+temp_next/
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+dist/
+build/
+*.log
+
+# --- Python Specifics ---
+__pycache__/
+backend/__pycache__/
+backend/utils/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+
+# --- Database & Ingestion ---
+# We are INCLUDING db_faiss because it is small (~4MB) and essential for portability.
+# documents/
+# If documents are very large, uncomment the line above to avoid pushing them.
+
+# --- OS Specifics ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
