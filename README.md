@@ -122,5 +122,5 @@ To update the knowledge base:
 
 ---
 
-**Lead Developer**: devejya56 | **AI Architect**: Antigravity AI  
+**Lead Developer**: devejya56 
 **Project Status**: Stable • Production Ready • Open for Contributions
