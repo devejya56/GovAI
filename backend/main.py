@@ -3,7 +3,10 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from typing import List, Optional
 import os
-from .chain import ChatbotSession, get_response_language
+try:
+    from .chain import ChatbotSession, get_response_language
+except ImportError:
+    from chain import ChatbotSession, get_response_language
 from dotenv import load_dotenv
 
 # Load ENV

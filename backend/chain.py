@@ -18,7 +18,10 @@ from langchain_community.cross_encoders import HuggingFaceCrossEncoder
 
 from langdetect import detect, DetectorFactory
 # Logic + Retrieval
-from .utils.embeddings import E5Embeddings
+try:
+    from .utils.embeddings import E5Embeddings
+except ImportError:
+    from utils.embeddings import E5Embeddings
 from datasets import Dataset
 from ragas import evaluate
 from ragas.metrics import faithfulness, answer_relevancy, context_precision
